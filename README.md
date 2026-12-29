@@ -1,6 +1,8 @@
 # Cybersecurity Portfolio
 
-I am Kobe Eason, a cybersecurity student at Maryville University of St. Louis, graduating in April 2028. This portfolio brings together security labs, technical demonstrations, and my work defining requirements and directing AI-assisted security projects.
+I am Kobe Eason, a cybersecurity student at Maryville University of St. Louis, with an expected graduation in 2028. This portfolio brings together my cloud and identity security labs, security operations experience, technical demonstrations, and AI-assisted security engineering projects.
+
+**Focus areas:** Identity and access management (IAM) · Cloud security · Security operations · Vulnerability management
 
 ## Security projects
 
@@ -20,6 +22,12 @@ Project focus: connecting network scans, CVE analysis, and asset context; visual
 
 Mimir validation on September 21, 2026: 100 automated tests passed. Compliance outputs and modeled attack paths require human review.
 
+### [Nexora — Azure cloud infrastructure and security lab](Projects/Nexora/README.md)
+
+Built a simulated enterprise in Microsoft Azure with two Ubuntu 24.04 VMs, peered hub/development virtual networks, Terraform-managed NSG rules, private VM IP addresses, Azure Bastion, and Trusted Launch security features. Practiced Entra ID and Azure RBAC.
+
+**Status:** Built lab; architecture write-up available. Original source and live validation are not included.
+
 ## Reproduce and inspect the projects
 
 | Project | Evidence | Run locally | Limits |
@@ -28,6 +36,14 @@ Mimir validation on September 21, 2026: 100 automated tests passed. Compliance o
 | Mimir | [My decisions and tradeoffs](https://github.com/keason-KE/mimir/blob/main/docs/CASE_STUDY.md) | [Setup and offline example](https://github.com/keason-KE/mimir/blob/main/docs/SETUP.md) | [Security boundaries](https://github.com/keason-KE/mimir/blob/main/docs/SECURITY.md) |
 
 For Mimir, I identified the HIPAA-focused compliance experience as a limitation and directed remediation-script generation. Generated scripts require human review; multi-framework compliance support is a future direction.
+
+## Identity security research and learning
+
+| Project or activity | Status |
+|---|---|
+| [NHI-RiskLab — Microsoft Entra ID workload identity research](Research/NHI-RiskLab/README.md) | Preliminary research; experiments paused |
+| [Entra ID Joiner–Mover–Leaver lifecycle lab](Research/IAM-Lifecycle/README.md) | Planned / design stage |
+| [IAM Learning Series: Okta Essentials and IAM with SailPoint](Research/IAM-Lifecycle/README.md) | Completion certificate, November 29, 2026 |
 
 ## Lab demonstrations
 
@@ -48,6 +64,11 @@ These exercises are presented as lab work, not as production penetration testing
 
 ## Professional context
 
-My current roles include L1 Security Analyst at Maryville University MSSP and Data Center Technician Intern at World Wide Technology. My resume describes the related security monitoring, CIS control audit, phishing simulation, and infrastructure experience.
+### [Security operations and infrastructure experience](Experience/Security-Operations/README.md)
+
+- **Maryville University MSSP — L1 Security Analyst:** Wazuh alert triage, authentication and endpoint log analysis, IOC investigation, MITRE ATT&CK mapping, incident documentation, and escalation.
+- **World Wide Technology — Data Center Technician Intern:** Enterprise server and network equipment deployment, hardware maintenance, connectivity diagnostics, and SecureCRT-based configuration.
+
+Client and employer-owned records are excluded from this public portfolio.
 
 [GitHub profile](https://github.com/keason-KE) · [LinkedIn](https://www.linkedin.com/in/kobe-eason-65a306335/)
